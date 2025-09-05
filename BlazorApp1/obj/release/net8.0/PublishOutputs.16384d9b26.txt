@@ -1,0 +1,7 @@
+C:\Users\Omer\Documents\github\Reversi\BlazorApp1\bin\release\net8.0\publish\BlazorApp1.exe
+C:\Users\Omer\Documents\github\Reversi\BlazorApp1\bin\release\net8.0\publish\appsettings.Development.json
+C:\Users\Omer\Documents\github\Reversi\BlazorApp1\bin\release\net8.0\publish\appsettings.json
+C:\Users\Omer\Documents\github\Reversi\BlazorApp1\bin\release\net8.0\publish\BlazorApp1.dll
+C:\Users\Omer\Documents\github\Reversi\BlazorApp1\bin\release\net8.0\publish\BlazorApp1.deps.json
+C:\Users\Omer\Documents\github\Reversi\BlazorApp1\bin\release\net8.0\publish\BlazorApp1.runtimeconfig.json
+C:\Users\Omer\Documents\github\Reversi\BlazorApp1\bin\release\net8.0\publish\BlazorApp1.pdb
